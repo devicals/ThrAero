@@ -6,6 +6,15 @@ all themes have light and dark mode support so dont worry about that
 
 ---
 
+## preview
+
+this is my theme (ThrAero - Devicals (Dark))
+uhhh just go on my website and in the settings menu you can preview themes so i mean all the themes here are based on the themes on my website so the color palletes are the same and everything so just choose which one you like there and find the corresponding discord theme i geuss
+
+<img width="1893" height="1096" alt="image" src="https://github.com/user-attachments/assets/46bba764-ad81-4218-adc1-0c78f9512bf6" />
+
+---
+
 ## how to install if youre a noob
 
 ### download
